@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Làng nghề Đà Nẵng - Khám phá làng nghề truyền thống</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <h1>Làng nghề Đà Nẵng</h1>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-desktop">
+                <a href="index.html#top">Trang chủ</a>
+                <a href="index.html#villages">Làng nghề</a>
+                <a href="index.html#locations">Đăng ký workshop</a>
+                <a href="index.html#about">Cẩm nang</a>
+                <a href="https://forms.gle/nePJQSq6c1fnv1R97" target="_blank" rel="noopener noreferrer">Đóng góp ý kiến</a>
+                <div class="language-wrapper">
+                    <span class="language-text">Ngôn Ngữ</span>
+                    <div id="google_translate_element"></div>
+</div>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+                <span class="menu-icon" id="menuIcon">☰</span>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav class="nav-mobile" id="navMobile">
+            <a href="index.html#top" onclick="closeMenu()">Trang chủ</a>
+            <a href="index.html#villages" onclick="closeMenu()">Làng nghề</a>
+            <a href="index.html#locations" onclick="closeMenu()">Đăng ký workshop</a>
+            <a href="index.html#about" onclick="closeMenu()">Cẩm nang</a>
+            <a href="https://forms.gle/nePJQSq6c1fnv1R97" onclick="closeMenu()" target="_blank" rel="noopener noreferrer">Đóng góp ý kiến</a>
+            <div class="language-wrapper">
+                <span class="language-text">Ngôn Ngữ</span>
+               <div id="google_mobile_place"></div>
+            </div>
+        </nav>
+    </header>
+
+</body>
+</html>
+    <!-- Footer -->
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Làng Triêm Tây">
+    <title>Làng lồng đèn Hội An</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * {
+            scroll-behavior: smooth;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.3), rgba(0,0,0,0.6));
+        }
+
+        .image-overlay {
+            background: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.4), transparent);
+        }
+
+        .hover-scale {
+            transition: transform 0.5s ease;
+        }
+
+        .hover-scale:hover {
+            transform: scale(1.1);
+        }
+
+        .mobile-menu {
+            display: none;
+        }
+
+        .mobile-menu.active {
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .desktop-nav {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-amber-600 rounded-full flex items-center justify-center">
+                        <span class="text-white text-xl">🎋</span>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-gray-900">Làng lồng đèn Hội An</h1>
+                        <p class="text-xs text-gray-600">Làng lồng đèn Hội An</p>
+                    </div>
+                </div>
+
+                <nav class="desktop-nav hidden md:flex gap-8">
+                    <a href="#home" class="text-gray-700 hover:text-amber-600 transition-colors">Trang chủ</a>
+                    <a href="#about" class="text-gray-700 hover:text-amber-600 transition-colors">Giới thiệu</a>
+                    <a href="#gallery" class="text-gray-700 hover:text-amber-600 transition-colors">Thư viện</a>
+                    
+                    <a href="#visit" class="text-gray-700 hover:text-amber-600 transition-colors">Tham quan</a>
+                </nav>
+
+                <button class="md:hidden p-2 text-gray-700" onclick="toggleMenu()">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu md:hidden pb-4" id="mobileMenu">
+                <nav class="flex flex-col gap-4">
+                    <a href="#home" class="text-gray-700 hover:text-amber-600 transition-colors" onclick="toggleMenu()">Trang chủ</a>
+                    <a href="#about" class="text-gray-700 hover:text-amber-600 transition-colors" onclick="toggleMenu()">Giới thiệu</a>
+                    <a href="#gallery" class="text-gray-700 hover:text-amber-600 transition-colors" onclick="toggleMenu()">Thư viện</a>
+                    
+                    <a href="#visit" class="text-gray-700 hover:text-amber-600 transition-colors" onclick="toggleMenu()">Tham quan</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="relative h-[600px] bg-gray-900">
+            <div class="absolute inset-0">
+                <img
+                    src="https://mia.vn/media/uploads/blog-du-lich/Pho-den-long-Hoi-An-Chiem-nguong-ve-dep-lung-linh-day-lang-man-01-1618322258.jpg"
+                    alt="Làng lồng đèn Hội An"
+                    class="w-full h-full object-cover opacity-70"
+                />
+                <div class="absolute inset-0 hero-gradient"></div>
+            </div>
+
+            <div class="relative h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center">
+                <div class="text-white max-w-3xl">
+                    <h2 class="text-5xl md:text-6xl font-bold mb-6">
+                        Làng lồng đèn Hội An
+                    </h2>
+                    <p class="text-xl md:text-2xl mb-8 text-gray-200">
+                        không gian văn hóa rực rỡ, nơi những đôi bàn tay khéo léo kết hợp nan tre và lụa là để tạo nên những biểu tượng ánh sáng lung linh, mang đậm linh hồn di sản của phố cổ.
+                    </p>
+                    <p class="text-lg text-gray-300 mb-8 leading-relaxed">
+                        Địa chỉ: Xưởng sản xuất đèn lồng Hà Linh ( 72 Trần Nhân Tông, phường Hội An, thành phố Đà Nẵng ).
+                    </p>
+                    <a href="#about" class="inline-block bg-amber-600 hover:bg-amber-700 text-white px-8 py-3 rounded-lg transition-colors">
+                        Khám phá ngay
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 bg-white">
+            <section class="intro-triem-tay">
+    <h2 class="main-title">Quy trình sản xuất</h2>
+    <p class="sub-title">Bảo tàng nghệ thuật ngoài trời độc đáo kết nối con người và hội họa</p>
+
+    <div class="intro-grid">
+        <div class="intro-item">
+            <div class="icon-circle">🎋</div>
+            <h3>Xử lý nan tre</h3>
+            <p>re già được ngâm nước muối, phơi khô rồi chẻ thành nan mảnh. Các nan tre được vót kỹ và uốn thành khung xương theo hình dáng mong muốn.</p>
+        </div>
+
+        <div class="intro-item">
+            <div class="icon-circle">🏮</div>
+            <h3>Taọ khung đèn</h3>
+            <p>Nghệ nhân dùng dây kẽm và vòng gỗ để kết nối các nan tre lại với nhau, tạo nên bộ khung vững chắc và cân đối cho lồng đèn.</p>
+        </div>
+
+        <div class="intro-item">
+            <div class="icon-circle">✂️</div>
+            <h3>Dán vải lụa</h3>
+            <p>Sử dụng vải lụa tơ tằm mềm mại, nghệ nhân khéo léo bôi hồ và dán vải lên khung đèn, yêu cầu sự tỉ mỉ để vải phẳng, không bị nhăn.</p>
+        </div>
+
+        <div class="intro-item">
+            <div class="icon-circle">🖌️</div>
+            <h3>Vẻ hoa văn</h3>
+            <p>Đây là khâu trang trí cuối cùng, nghệ nhân vẽ các tích cổ, hoa văn hoặc viết thư pháp lên mặt vải để hoàn thiện vẻ đẹp di sản.</p>
+        </div>
+    </div>
+    <style>
+    .intro-triem-tay {
+        text-align: center;
+        padding: 80px 20px;
+        background-color: #ffffff;
+        font-family: 'Arial', sans-serif;
+    }
+    .main-title { font-size: 2.2rem; font-weight: 800; color: #1a1c2e; margin-bottom: 15px; }
+    .sub-title { font-size: 1.1rem; color: #666; margin-bottom: 60px; max-width: 800px; margin: 0 auto 60px; line-height: 1.6; }
+    
+    .intro-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    
+    .intro-item { text-align: center; }
+    
+    /* Vòng tròn vàng nhạt chứa Icon */
+    .icon-circle {
+        width: 85px; height: 85px;
+        background-color: #fff9e6; /* Màu chuẩn như mẫu */
+        border-radius: 50%;
+        display: flex; align-items: center; justify-content: center;
+        margin: 0 auto 25px;
+        font-size: 38px;
+    }
+    
+    .intro-item h3 { font-size: 1.3rem; font-weight: 700; color: #1a1c2e; margin-bottom: 15px; }
+    .intro-item p { font-size: 1rem; line-height: 1.7; color: #555; padding: 0 10px; }
+
+    /* Responsive */
+    @media screen and (max-width: 768px) {
+        .main-title { font-size: 1.8rem; }
+        .intro-grid { gap: 40px; }
+    }
+</style>
+</section>
+
+            <section class="premium-history-section">
+    <div class="premium-card">
+        <div class="premium-text-box">
+            <h2 class="premium-title">Lịch sử hình thành và phát triển</h2>
+            <div class="premium-description">
+                <p>Theo Trung tâm Quản lý và Bảo tồn di tích Hội An, làng nghề đèn lồng phố cổ Hội An đã xuất hiện từ thế kỷ 17. Với vị trí trung tâm giao thương, Hội An đã hòa quyện các yếu tố văn hóa từ Việt Nam, Nhật Bản, Trung Quốc và phương Tây. Tập quán sử dụng đèn lồng trong các dịp lễ, Tết đã trở nên phổ biến không chỉ trong cộng đồng người ngoại kiều mà còn với người bản địa suốt hơn 400 năm qua.
+
+Người dân Hội An kể rằng “ông tổ” của nghề làm đèn lồng là Xã Đường, người chuyên làm đầu lân và đèn lồng cho các lễ hội. Tiếp thu kỹ thuật từ những chiếc đèn lồng cổ, người Hội An đã cải tiến và sáng tạo, làm cho đèn lồng ngày càng đa dạng. Kể từ năm 1998, thị xã Hội An đã phát động phong trào Đêm rằm phố cổ, khuyến khích sử dụng đèn lồng thay cho đèn điện tại các đình chùa, giúp đèn lồng trở thành một sản phẩm du lịch độc đáo và thúc đẩy sự phát triển của nghề làm đèn lồng. </p>
+                
+            </div>
+        </div>
+
+        <div class="premium-image-box">
+            <img src="https://suoiluong.com.vn/wp-content/uploads/2024/08/lang-nghe-lam-den-long-pho-co-hoi-an.jpg" alt="Làng lồng đèn Hội An">
+        </div>
+        <style>
+    /* Tổng thể khu vực */
+    .premium-history-section {
+        padding: 40px 10px;
+        display: flex;
+        justify-content: center;
+        background-color: #fcfcfc; /* Nền ngoài cùng hơi xám nhẹ */
+    }
+
+    /* CÁI KHUNG MÀU KEM (GIỐNG ẢNH 100%) */
+    .premium-card {
+        background-color: #fffdf2; /* Màu kem chuẩn mẫu */
+        max-width: 1100px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        padding: 60px; /* Khoảng cách từ nội dung đến mép khung */
+        border-radius: 40px; /* Bo góc cực tròn như ảnh */
+        box-shadow: 0 10px 30px rgba(0,0,0,0.03); /* Đổ bóng cực nhẹ */
+        gap: 50px; /* Khoảng cách giữa chữ và ảnh */
+    }
+
+    /* Căn chỉnh phần chữ */
+    .premium-text-box {
+        flex: 1.3;
+        text-align: left;
+    }
+
+    .premium-title {
+        font-family: 'Arial', sans-serif;
+        font-size: 28px;
+        font-weight: 800;
+        color: #1a1a1a;
+        margin-bottom: 30px;
+        letter-spacing: -0.5px;
+    }
+
+    .premium-description p {
+        font-family: 'Arial', sans-serif;
+        font-size: 17px;
+        line-height: 1.8;
+        color: #333;
+        margin-bottom: 20px;
+    }
+
+    /* Căn chỉnh phần ảnh */
+    .premium-image-box {
+        flex: 1;
+    }
+
+    .premium-image-box img {
+        width: 100%;
+        height: auto;
+        border-radius: 20px; /* Ảnh cũng được bo góc */
+        object-fit: cover;
+        display: block;
+    }
+
+    /* Tương thích điện thoại (Xoay dọc) */
+    @media screen and (max-width: 900px) {
+        .premium-card {
+            flex-direction: column;
+            padding: 30px;
+            gap: 30px;
+            border-radius: 20px;
+        }
+        .premium-text-box {
+            order: 1; /* Chữ nằm trên */
+        }
+        .premium-image-box {
+            order: 2; /* Ảnh nằm dưới */
+        }
+    }
+</style>
+    </div>
+</section>
+    <section class="triem-tay-info-box">
+    <div class="info-combined-card">
+        <div class="info-text-side">
+            <div class="info-section">
+                <h2 class="info-header">Sản phẩm du lịch</h2>
+                <p>Sản phẩm du lịch tại làng lồng đèn Hội An là một sự kết hợp tinh tế giữa tham quan truyền thống và trải nghiệm thực tế đầy sáng tạo. Điểm nhấn độc đáo nhất chính là các Workshop học làm lồng đèn, nơi du khách được các nghệ nhân cầm tay chỉ việc, tự chọn khung tre, sắc lụa và tỉ mỉ dán từng nếp vải để tạo nên tác phẩm của riêng mình. Bên cạnh đó, các dòng sản phẩm lồng đèn gấp gọn với khung thép thông minh đã trở thành món quà lưu niệm "phải mua" vì sự tiện lợi và đa dạng về kiểu dáng như hình quả trám, hình củ tỏi hay hình bánh ú. Đặc biệt, hoạt động thả đèn hoa đăng trên sông Hoài vào các đêm rằm không chỉ là một dịch vụ du lịch mà còn là một "bữa tiệc thị giác" huyền ảo, cho phép du khách trực tiếp tham gia vào không gian văn hóa tâm linh của phố Hội. </p>
+            </div>
+
+            <div class="info-section">
+                <h2 class="info-header">Giá trị văn hoá - nghệ thuật</h2>
+                <p>Giá trị văn hóa và mỹ thuật của lồng đèn Hội An nằm ở sự giao thoa tinh tế giữa các nền văn minh Đông Á, biến một vật dụng chiếu sáng thông thường thành một "biểu tượng di sản" sống động. Về mặt mỹ thuật, lồng đèn gây ấn tượng bởi sự đa dạng trong tạo hình—từ dáng tròn viên mãn, hình quả trám thanh thoát đến hình củ tỏi hay bánh ú độc đáo—kết hợp cùng chất liệu lụa tơ tằm Hà Đông rực rỡ, giúp ánh sáng tỏa ra vừa huyền ảo, vừa ấm cúng. Những họa tiết thêu tay hay vẽ thư pháp trên mặt đèn không chỉ là trang trí mà còn là những bức họa dân gian giàu tính tạo hình. Về mặt văn hóa, mỗi chiếc đèn lồng thắp sáng trước hiên nhà là biểu tượng của sự may mắn, bình an và lòng hiếu khách của người dân phố Hội. Nó không chỉ là sản phẩm thủ công, mà còn là nhịp cầu nối quá khứ với hiện tại, góp phần tạo nên bản sắc "đêm rằm phố cổ" độc nhất vô nhị, giúp Hội An khẳng định vị thế là một trong những điểm đến văn hóa quyến rũ nhất thế giới.  </p>
+            </div>
+        </div>
+
+       
+    </div>
+    <style>
+    .triem-tay-info-box {
+        padding: 60px 20px;
+        background-color: #fcfcfc;
+        display: flex;
+        justify-content: center;
+    }
+
+    /* Khung nền kem bo góc chứa tất cả */
+    .info-combined-card {
+        background-color: #fffdf2; /* Màu kem chuẩn mẫu */
+        max-width: 1200px;
+        width: 100%;
+        display: flex;
+        gap: 50px;
+        padding: 60px;
+        border-radius: 40px; /* Bo góc cực tròn */
+        box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+        align-items: flex-start;
+    }
+
+    /* Phần văn bản bên trái */
+    .info-text-side {
+        flex: 1.2;
+    }
+
+    .info-section {
+        margin-bottom: 40px;
+    }
+
+    .info-section:last-child {
+        margin-bottom: 0;
+    }
+
+    .info-header {
+        font-family: 'Arial', sans-serif;
+        font-size: 24px;
+        font-weight: 800;
+        font-style: italic; /* Chữ nghiêng giống ảnh mẫu */
+        color: #1a1a1a;
+        margin-bottom: 20px;
+    }
+
+    .info-section p {
+        font-family: 'Arial', sans-serif;
+        font-size: 16px;
+        line-height: 1.8;
+        color: #333;
+        text-align: justify; /* Căn đều hai bên cho chuyên nghiệp */
+    }
+
+    /* Phần ảnh bên phải */
+    .info-image-side {
+        flex: 1;
+        position: sticky; /* Ảnh sẽ trượt theo khi cuộn nếu nội dung chữ quá dài */
+        top: 100px;
+    }
+
+    .info-image-side img {
+        width: 100%;
+        border-radius: 20px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    .image-caption {
+        margin-top: 15px;
+        font-style: italic;
+        font-size: 14px;
+        color: #666;
+        text-align: center;
+    }
+
+    /* Mobile: Xếp dọc */
+    @media screen and (max-width: 992px) {
+        .info-combined-card {
+            flex-direction: column;
+            padding: 30px;
+        }
+        .info-image-side {
+            order: -1; /* Ảnh hiện lên trên cùng trên điện thoại */
+            margin-bottom: 30px;
+        }
+    }
+</style>
+</section>
+</section>
+
+        <!-- Visit Section -->
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const navMobile = document.getElementById('navMobile');
+        const menuIcon = document.getElementById('menuIcon');
+
+        menuBtn.addEventListener('click', function() {
+            navMobile.classList.toggle('active');
+            menuIcon.textContent = navMobile.classList.contains('active') ? '✕' : '☰';
+        });
+
+        function closeMenu() {
+            navMobile.classList.remove('active');
+            menuIcon.textContent = '☰';
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 64;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Toggle additional villages
+        function toggleVillages() {
+            const moreVillages = document.getElementById('moreVillages');
+            const moreBtnText = document.getElementById('moreBtnText');
+            const moreBtnIcon = document.getElementById('moreBtnIcon');
+
+            if (moreVillages.classList.contains('hidden')) {
+                // Expand
+                moreVillages.classList.remove('hidden');
+                moreBtnText.textContent = 'Thu gọn';
+                moreBtnIcon.textContent = '▲';
+                
+                // Optional: Smooth scroll to the start of the new content
+                moreVillages.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            } else {
+                // Collapse
+                moreVillages.classList.add('hidden');
+                moreBtnText.textContent = 'Xem thêm';
+                moreBtnIcon.textContent = '▼';
+                
+                // Scroll back up to the main section
+                document.getElementById('villages').scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+</script>
+<script type="text/javascript">
+    // 1. Khởi tạo bộ máy dịch
+    function googleTranslateElementInit() {
+        new google.translate.TranslateElement({
+            pageLanguage: 'vi',
+            includedLanguages: 'vi,en,ja,ko,zh-CN',
+            layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+            autoDisplay: false
+        }, 'google_translate_element');
+    }
+
+    // 2. Mẹo đổi chữ "Select Language" thành "Chọn..." ngay khi load xong
+    var checkExist = setInterval(function() {
+        var googleSelect = document.querySelector('.goog-te-combo');
+        if (googleSelect) {
+            googleSelect.options[0].text = ''; 
+            clearInterval(checkExist);
+        }
+    }, 100);
+    function moveLanguageFolder() {
+        const desktopPlace = document.getElementById('google_translate_element');
+        const mobilePlace = document.getElementById('google_mobile_place');
+        const widget = document.querySelector('.goog-te-combo'); // Tìm cái ô chọn
+
+        if (window.innerWidth <= 768) {
+            // Nếu là điện thoại, chuyển cụm ngôn ngữ vào menu mobile
+            if (mobilePlace && desktopPlace.children.length > 0) {
+                mobilePlace.appendChild(desktopPlace.firstElementChild);
+            }
+        } else {
+            // Nếu là laptop, chuyển cụm ngôn ngữ về lại menu desktop
+            if (desktopPlace && mobilePlace.children.length > 0) {
+                desktopPlace.appendChild(mobilePlace.firstElementChild);
+            }
+        }
+    }
+
+    // Chạy khi vừa load trang và khi xoay/đổi kích thước màn hình
+    window.addEventListener('resize', moveLanguageFolder);
+    window.addEventListener('load', moveLanguageFolder);
+</script>
+
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>
+    /* KHUNG CHỨA CẢ CỤM */
+    .language-wrapper {
+        display: inline-flex !important;
+        align-items: center !important;
+        gap: 5px !important;
+        position: relative !important;
+        white-space: nowrap !important;
+    }
+
+    /* Ô CHỨA WIDGET GOOGLE */
+    #google_translate_element, #google_mobile_place {
+        position: relative !important;
+        width: 46px !important;
+        height: 26px !important;
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* ÉP HIỆN Ô CAM (PHÁ TÀNG HÌNH TRÊN MOBILE) */
+    select.goog-te-combo {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        position: absolute !important;
+        top: 0; left: 0;
+        width: 100% !important;
+        height: 100% !important;
+        border: 2px solid #e67e22 !important;
+        border-radius: 15px !important;
+        background-color: white !important;
+        -webkit-appearance: none !important; /* Quan trọng cho iPhone */
+        appearance: none !important;
+        color: transparent !important;
+        z-index: 5 !important; /* Lớp nền */
+        cursor: pointer !important;
+    }
+
+    /* ÉP HIỆN MŨI TÊN ĐÈ LÊN TRÊN Ô */
+    #google_translate_element::after, #google_mobile_place::after {
+        content: "" !important;
+        width: 0; height: 0;
+        border-left: 5px solid transparent !important;
+        border-right: 5px solid transparent !important;
+        border-top: 6px solid #e67e22 !important;
+        position: absolute !important;
+        top: 50% !important;
+        left: 50% !important;
+        transform: translate(-50%, -30%) !important;
+        z-index: 10 !important; /* Nằm trên ô cam */
+        pointer-events: none !important;
+    }
+
+    /* DỌN RÁC GOOGLE */
+    .goog-logo-link, .goog-te-gadget span, .goog-te-banner-frame { display: none !important; }
+    body { top: 0px !important; }
+</style>
+</body>
+</html>
+

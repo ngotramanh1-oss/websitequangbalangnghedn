@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Làng nghề Đà Nẵng - Khám phá làng nghề truyền thống</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <h1>Làng nghề Đà Nẵng</h1>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-desktop">
+                <a href="index.html#top">Trang chủ</a>
+                <a href="index.html#villages">Làng nghề</a>
+                <a href="index.html#locations">Đăng ký workshop</a>
+                <a href="index.html#about">Cẩm nang</a>
+                <a href="https://forms.gle/nePJQSq6c1fnv1R97" target="_blank" rel="noopener noreferrer">Đóng góp ý kiến</a>
+                <div class="language-wrapper">
+                    <span class="language-text">Ngôn Ngữ</span>
+                    <div id="google_translate_element"></div>
+</div>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+                <span class="menu-icon" id="menuIcon">☰</span>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav class="nav-mobile" id="navMobile">
+            <a href="index.html#top" onclick="closeMenu()">Trang chủ</a>
+            <a href="index.html#villages" onclick="closeMenu()">Làng nghề</a>
+            <a href="index.html#locations" onclick="closeMenu()">Đăng ký workshop</a>
+            <a href="index.html#about" onclick="closeMenu()">Cẩm nang</a>
+            <a href="https://forms.gle/nePJQSq6c1fnv1R97" onclick="closeMenu()" target="_blank" rel="noopener noreferrer">Đóng góp ý kiến</a>
+            <div class="language-wrapper">
+                <span class="language-text">Ngôn Ngữ</span>
+               <div id="google_mobile_place"></div>
+            </div>
+        </nav>
+    </header>
+
+</body>
+</html>
+    <!-- Footer -->
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Làng Triêm Tây">
+    <title>Làng nước mắm Nam Ô</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * {
+            scroll-behavior: smooth;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.4), rgba(0,0,0,0.3), rgba(0,0,0,0.6));
+        }
+
+        .image-overlay {
+            background: linear-gradient(to top, rgba(0,0,0,0.8), rgba(0,0,0,0.4), transparent);
+        }
+
+        .hover-scale {
+            transition: transform 0.5s ease;
+        }
+
+        .hover-scale:hover {
+            transform: scale(1.1);
+        }
+
+        .mobile-menu {
+            display: none;
+        }
+
+        .mobile-menu.active {
+            display: block;
+        }
+
+        @media (max-width: 768px) {
+            .desktop-nav {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white">
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-amber-600 rounded-full flex items-center justify-center">
+                        <span class="text-white text-xl">🎋</span>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-gray-900">Làng nước mắm Nam Ô</h1>
+                        <p class="text-xs text-gray-600">Nam ô Village</p>
+                    </div>
+                </div>
+
+                <nav class="desktop-nav hidden md:flex gap-8">
+                    <a href="#home" class="text-gray-700 hover:text-amber-600 transition-colors">Trang chủ</a>
+                    <a href="#about" class="text-gray-700 hover:text-amber-600 transition-colors">Giới thiệu</a>
+                    <a href="#gallery" class="text-gray-700 hover:text-amber-600 transition-colors">Thư viện</a>
+                    
+                    <a href="#visit" class="text-gray-700 hover:text-amber-600 transition-colors">Tham quan</a>
+                </nav>
+
+                <button class="md:hidden p-2 text-gray-700" onclick="toggleMenu()">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu md:hidden pb-4" id="mobileMenu">
+                <nav class="flex flex-col gap-4">
+                    <a href="#home" class="text-gray-700 hover:text-amber-600 transition-colors" onclick="toggleMenu()">Trang chủ</a>
+                    <a href="#about" class="text-gray-700 hover:text-amber-600 transition-colors" onclick="toggleMenu()">Giới thiệu</a>
+                    <a href="#gallery" class="text-gray-700 hover:text-amber-600 transition-colors" onclick="toggleMenu()">Thư viện</a>
+                    
+                    <a href="#visit" class="text-gray-700 hover:text-amber-600 transition-colors" onclick="toggleMenu()">Tham quan</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="relative h-[600px] bg-gray-900">
+            <div class="absolute inset-0">
+                <img
+                    src="https://mia.vn/media/uploads/blog-du-lich/lang-nghe-nuoc-mam-nam-o-lam-mam-1728412594.jpg"
+                    alt="Làng nước mắm Nam Ô"
+                    class="w-full h-full object-cover opacity-70"
+                />
+                <div class="absolute inset-0 hero-gradient"></div>
+            </div>
+
+            <div class="relative h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center">
+                <div class="text-white max-w-3xl">
+                    <h2 class="text-5xl md:text-6xl font-bold mb-6">
+                        Làng nước mắm Nam Ô
+                    </h2>
+                    <p class="text-xl md:text-2xl mb-8 text-gray-200">
+                        Nghề làm nước mắm tại làng nghề nước mắm Nam Ô được công nhận là Di sản văn hóa phi vật thể Quốc gia vào năm 2019.
+                    </p>
+                    <p class="text-lg text-gray-300 mb-8 leading-relaxed">
+                        Địa chỉ: Kiệt 884/74/4 Nguyễn Lương Bằng, Phường Hòa Hiệp Nam, Quận Liên Chiểu, TP. Đà Nẵng 
+                    </p>
+                    <p class="text-lg text-gray-300 mb-8 leading-relaxed">
+                        Thời gian: 7:00-18:00
+                    </p>
+                    <a href="#about" class="inline-block bg-amber-600 hover:bg-amber-700 text-white px-8 py-3 rounded-lg transition-colors">
+                        Khám phá ngay
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 bg-white">
+            <section class="intro-triem-tay">
+    <h2 class="main-title">Giới thiệu về Làng nước mắm Nam Ô</h2>
+    <p class="sub-title">Di sản văn hóa phi vật thể quốc gia - Tinh hoa gia vị từ biển cả Đà Nẵng</p>
+
+    <div class="intro-grid">
+        <div class="intro-item">
+            <div class="icon-circle">🌊</div>
+            <h3>Cá cơm than tươi</h3>
+            <p>Sử dụng 100% cá cơm than đánh bắt trực tiếp từ vùng biển Đà Nẵng, đảm bảo độ tươi và hàm lượng đạm cao nhất.</p>
+        </div>
+
+        <div class="intro-item">
+            <div class="icon-circle">🏺</div>
+            <h3>Ủ chượp thủ công</h3>
+            <p>Quy trình ủ ròng rã 12 tháng trong vại sành theo công thức gia truyền, tạo nên vị ngọt thanh và hương thơm đặc trưng.</p>
+        </div>
+
+        <div class="intro-item">
+            <div class="icon-circle">🌟</div>
+            <h3>Màu hổ phách</h3>
+            <p>Nước mắm Nam Ô nguyên chất có màu vàng hổ phách đậm đà, sóng sánh, là biểu tượng của chất lượng thượng hạng.</p>
+        </div>
+
+        <div class="intro-item">
+            <div class="icon-circle">🛡️</div>
+            <h3>Di sản quốc gia</h3>
+            <p>Được công nhận là Di sản văn hóa phi vật thể quốc gia, khẳng định vị thế và tâm huyết bảo tồn của người dân làng chài.</p>
+        </div>
+    </div>
+    <style>
+    .intro-triem-tay {
+        text-align: center;
+        padding: 80px 20px;
+        background-color: #ffffff;
+        font-family: 'Arial', sans-serif;
+    }
+    .main-title { font-size: 2.2rem; font-weight: 800; color: #1a1c2e; margin-bottom: 15px; }
+    .sub-title { font-size: 1.1rem; color: #666; margin-bottom: 60px; max-width: 800px; margin: 0 auto 60px; line-height: 1.6; }
+    
+    .intro-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    
+    .intro-item { text-align: center; }
+    
+    /* Vòng tròn vàng nhạt chứa Icon */
+    .icon-circle {
+        width: 85px; height: 85px;
+        background-color: #fff9e6; /* Màu chuẩn như mẫu */
+        border-radius: 50%;
+        display: flex; align-items: center; justify-content: center;
+        margin: 0 auto 25px;
+        font-size: 38px;
+    }
+    
+    .intro-item h3 { font-size: 1.3rem; font-weight: 700; color: #1a1c2e; margin-bottom: 15px; }
+    .intro-item p { font-size: 1rem; line-height: 1.7; color: #555; padding: 0 10px; }
+
+    /* Responsive */
+    @media screen and (max-width: 768px) {
+        .main-title { font-size: 1.8rem; }
+        .intro-grid { gap: 40px; }
+    }
+</style>
+</section>
+
+            <section class="premium-history-section">
+    <div class="premium-card">
+        <div class="premium-text-box">
+            <h2 class="premium-title">Lịch sử hình thành và phát triển</h2>
+            <div class="premium-description">
+                <p>Tới nay, không ai nhớ được ngôi làng ra đời chính xác vào năm nào, chỉ biết là vào khoảng cuối thế kỷ 19 đầu 20, làng nghề đã phát triển rất mạnh mẽ.
+
+Vào khoảng những năm 80 thế kỷ 20, thương hiệu nước mắm truyền thống Đà Nẵng đã được tặng thưởng Huy Chương Vàng tại hội chợ triển lãm Giảng Võ. Năm 2019, làng nghề nước mắm Nam Ô Đà Nẵng được công nhận là Di sản Văn hoá phi vật thể Quốc gia.
+
+Hiện nay có 54 hộ tham gia vào làng nghề nước mắm truyền thống.</p>
+                
+            </div>
+        </div>
+
+        <div class="premium-image-box">
+            <img src="https://gotrangtri.vn/wp-content/uploads/2018/05/lang-nghe-nuoc-mam-nam-o-1.jpg" alt="Làng nghề nước mắm Nam Ô">
+        </div>
+        <style>
+    /* Tổng thể khu vực */
+    .premium-history-section {
+        padding: 40px 10px;
+        display: flex;
+        justify-content: center;
+        background-color: #fcfcfc; /* Nền ngoài cùng hơi xám nhẹ */
+    }
+
+    /* CÁI KHUNG MÀU KEM (GIỐNG ẢNH 100%) */
+    .premium-card {
+        background-color: #fffdf2; /* Màu kem chuẩn mẫu */
+        max-width: 1100px;
+        width: 100%;
+        display: flex;
+        align-items: center;
+        padding: 60px; /* Khoảng cách từ nội dung đến mép khung */
+        border-radius: 40px; /* Bo góc cực tròn như ảnh */
+        box-shadow: 0 10px 30px rgba(0,0,0,0.03); /* Đổ bóng cực nhẹ */
+        gap: 50px; /* Khoảng cách giữa chữ và ảnh */
+    }
+
+    /* Căn chỉnh phần chữ */
+    .premium-text-box {
+        flex: 1.3;
+        text-align: left;
+    }
+
+    .premium-title {
+        font-family: 'Arial', sans-serif;
+        font-size: 28px;
+        font-weight: 800;
+        color: #1a1a1a;
+        margin-bottom: 30px;
+        letter-spacing: -0.5px;
+    }
+
+    .premium-description p {
+        font-family: 'Arial', sans-serif;
+        font-size: 17px;
+        line-height: 1.8;
+        color: #333;
+        margin-bottom: 20px;
+    }
+
+    /* Căn chỉnh phần ảnh */
+    .premium-image-box {
+        flex: 1;
+    }
+
+    .premium-image-box img {
+        width: 100%;
+        height: auto;
+        border-radius: 20px; /* Ảnh cũng được bo góc */
+        object-fit: cover;
+        display: block;
+    }
+
+    /* Tương thích điện thoại (Xoay dọc) */
+    @media screen and (max-width: 900px) {
+        .premium-card {
+            flex-direction: column;
+            padding: 30px;
+            gap: 30px;
+            border-radius: 20px;
+        }
+        .premium-text-box {
+            order: 1; /* Chữ nằm trên */
+        }
+        .premium-image-box {
+            order: 2; /* Ảnh nằm dưới */
+        }
+    }
+</style>
+    </div>
+</section>
+    <section class="triem-tay-info-box">
+    <div class="info-combined-card">
+        <div class="info-text-side">
+            <div class="info-section">
+                <h2 class="info-header">Các sản phẩm tại làng nghề</h2>
+                <p>Các sản phẩm chính của làng nghề nước mắm Nam Ô tập trung vào nước mắm truyền thống (cốt, nhĩ) từ cá cơm than, nổi tiếng đạm đà và thơm ngon, bên cạnh đó còn có các sản phẩm chế biến từ hải sản như gỏi cá Nam Ô, rong mứt, mắm ruốc, và mắm ngắn ngày, tất cả đều sử dụng phương pháp thủ công, ủ chượp kỹ lưỡng từ cá cơm than và muối Cà Ná
+
+Nước mắm cốt: Đây là loại nước mắm nguyên chất nhất, được lọc từ những giọt mắm đầu tiên sau quá trình ủ chượp. Nước mắm cốt thường có hương vị đậm đà, mặn mà và màu sắc đẹp mắt.
+
+Nước mắm nhĩ: Nước mắm nhĩ là loại nước mắm được lấy từ những giọt nước mắm chảy ra tự nhiên từ thùng ủ chượp mà không qua bất kỳ quá trình ép nào. Hương vị của nước mắm nhĩ thường nhẹ nhàng hơn so với mắm cốt, phù hợp với người dùng ưa chuộng mắm không quá đậm.</p>
+            </div>
+
+            <div class="info-section">
+                <h2 class="info-header">Giá trị văn hóa</h2>
+                <p>Bộ VHTTDL vừa ban hành quyết định số 2974/QĐ- BVHTTDL công bố danh mục di sản văn hóa phi vật thể quốc gia. Trong đó, nghề làm nước mắm Nam Ô, Phường Hòa Hiệp Nam, phường Hòa Hiệp Bắc, Quận Liên Chiểu, TP. Đà Nẵng đã được đưa vào danh mục này.
+
+Làng nghề nước mắm Nam Ô là một trong số ít làng nghề nước mắm truyền thống còn tồn tại trên cả nước vừa được đưa vào Danh mục di sản văn hóa phi vật thể quốc gia. Nước mắm Nam Ô từng là sản vật tiến vua, được chế biến theo phương pháp thủ công truyền thống, có hương thơm, mùi vị đặc trưng, ngọt tự nhiên, màu đỏ thẫm như màu cánh gián. Từ thời mở đất, lập làng của các thế hệ trước, nghề đi biển đánh bắt hải sản phát triển mạnh và kéo theo đó là nghề chế biến thực phẩm cũng hình thành và phát triển, đặc biệt là từ con cá cơm than, người dân đã biết chế biến ra thứ nước mắm thơm ngon, mang thương hiệu nước mắm Nam Ô. Nghề làm nước mắm ở Nam Ô đã đem lại cho một bộ phận nhân dân của làng có công ăn việc làm  ổn định, có thu nhập khá hơn so với nghề nông. Sản phẩm của làng nghề được tiêu thụ tại các nơi phương trên địa bàn thành phố và các địa phương lân cận, ngoài ra còn theo chân người dân, du khách đến các vùng miền trong nước và quốc tế.
+
+Trải qua thời gian, đến nay, nghề làm nước mắm Nam Ô vẫn được gìn giữ, bảo tồn, phát huy và trao truyền những kinh nghiệm dân gian, những bí quyết về kỹ thuật làm nước mắm. Đây không chỉ là một sản phẩm vật chất hiện diện trong bữa ăn hàng ngày của người dân mà còn mang lại lợi ích trong phát triển kinh tế - xã hội cho địa phương và cộng đồng.
+
+Nước mắm Nam Ô còn là một sản phẩm văn hóa tinh thần đặc sắc của làng nghề truyền thống bao đời, thể hiện bản sắc của cộng đồng địa phương, phản ánh sự đa dạng văn hóa, sự sáng tạo của con người, được kế tục qua nhiều thế hệ. Đối với người dân xứ Quảng, trong đó có người dân TP. Đà Nẵng, nước mắm không chỉ là món ăn, là gia vị mà còn là một phần của lịch sử, của văn hóa, hàm chứa những tri thức dân gian, thể hiện bản sắc của cộng đồng địa phương.
+
+Bên cạnh đó, ngoài lợi thế về cảnh quan thiên nhiên lý tưởng, Làng nghề truyền thống nước mắm Nam Ô có vị trí địa lý thuận lợi, lại gắn với các di chỉ văn hóa có lịch sử hình thành từ thời cha ông mở cõi như: đền thờ bà Liễu Hạnh, mộ Huyền Trân công chúa, mộ cổ tiền hiền làng Nam Ô, lăng thờ cá Ông và các di chỉ, phế tích Chăm…  Đó là điều kiện thuận lợi và rất phù hợp để liên kết phát triển du lịch làng nghề gắn với phát triển du lịch tại địa phương.</p>
+            </div>
+        </div>
+
+        
+    </div>
+    <style>
+    .triem-tay-info-box {
+        padding: 60px 20px;
+        background-color: #fcfcfc;
+        display: flex;
+        justify-content: center;
+    }
+
+    /* Khung nền kem bo góc chứa tất cả */
+    .info-combined-card {
+        background-color: #fffdf2; /* Màu kem chuẩn mẫu */
+        max-width: 1200px;
+        width: 100%;
+        display: flex;
+        gap: 50px;
+        padding: 60px;
+        border-radius: 40px; /* Bo góc cực tròn */
+        box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+        align-items: flex-start;
+    }
+
+    /* Phần văn bản bên trái */
+    .info-text-side {
+        flex: 1.2;
+    }
+
+    .info-section {
+        margin-bottom: 40px;
+    }
+
+    .info-section:last-child {
+        margin-bottom: 0;
+    }
+
+    .info-header {
+        font-family: 'Arial', sans-serif;
+        font-size: 24px;
+        font-weight: 800;
+        font-style: italic; /* Chữ nghiêng giống ảnh mẫu */
+        color: #1a1a1a;
+        margin-bottom: 20px;
+    }
+
+    .info-section p {
+        font-family: 'Arial', sans-serif;
+        font-size: 16px;
+        line-height: 1.8;
+        color: #333;
+        text-align: justify; /* Căn đều hai bên cho chuyên nghiệp */
+    }
+
+    /* Phần ảnh bên phải */
+    
+
+    .info-image-side img {
+        width: 100%;
+        border-radius: 20px;
+        box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    }
+
+    .image-caption {
+        margin-top: 15px;
+        font-style: italic;
+        font-size: 14px;
+        color: #666;
+        text-align: center;
+    }
+
+    /* Mobile: Xếp dọc */
+    @media screen and (max-width: 992px) {
+        .info-combined-card {
+            flex-direction: column;
+            padding: 30px;
+        }
+        .info-image-side {
+            order: -1; /* Ảnh hiện lên trên cùng trên điện thoại */
+            margin-bottom: 30px;
+        }
+    }
+</style>
+</section>
+</section>
+
+        <!-- Visit Section -->
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menuBtn');
+        const navMobile = document.getElementById('navMobile');
+        const menuIcon = document.getElementById('menuIcon');
+
+        menuBtn.addEventListener('click', function() {
+            navMobile.classList.toggle('active');
+            menuIcon.textContent = navMobile.classList.contains('active') ? '✕' : '☰';
+        });
+
+        function closeMenu() {
+            navMobile.classList.remove('active');
+            menuIcon.textContent = '☰';
+        }
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 64;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Toggle additional villages
+        function toggleVillages() {
+            const moreVillages = document.getElementById('moreVillages');
+            const moreBtnText = document.getElementById('moreBtnText');
+            const moreBtnIcon = document.getElementById('moreBtnIcon');
+
+            if (moreVillages.classList.contains('hidden')) {
+                // Expand
+                moreVillages.classList.remove('hidden');
+                moreBtnText.textContent = 'Thu gọn';
+                moreBtnIcon.textContent = '▲';
+                
+                // Optional: Smooth scroll to the start of the new content
+                moreVillages.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            } else {
+                // Collapse
+                moreVillages.classList.add('hidden');
+                moreBtnText.textContent = 'Xem thêm';
+                moreBtnIcon.textContent = '▼';
+                
+                // Scroll back up to the main section
+                document.getElementById('villages').scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+</script>
+<script type="text/javascript">
+    // 1. Khởi tạo bộ máy dịch
+    function googleTranslateElementInit() {
+        new google.translate.TranslateElement({
+            pageLanguage: 'vi',
+            includedLanguages: 'vi,en,ja,ko,zh-CN',
+            layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+            autoDisplay: false
+        }, 'google_translate_element');
+    }
+
+    // 2. Mẹo đổi chữ "Select Language" thành "Chọn..." ngay khi load xong
+    var checkExist = setInterval(function() {
+        var googleSelect = document.querySelector('.goog-te-combo');
+        if (googleSelect) {
+            googleSelect.options[0].text = ''; 
+            clearInterval(checkExist);
+        }
+    }, 100);
+    function moveLanguageFolder() {
+        const desktopPlace = document.getElementById('google_translate_element');
+        const mobilePlace = document.getElementById('google_mobile_place');
+        const widget = document.querySelector('.goog-te-combo'); // Tìm cái ô chọn
+
+        if (window.innerWidth <= 768) {
+            // Nếu là điện thoại, chuyển cụm ngôn ngữ vào menu mobile
+            if (mobilePlace && desktopPlace.children.length > 0) {
+                mobilePlace.appendChild(desktopPlace.firstElementChild);
+            }
+        } else {
+            // Nếu là laptop, chuyển cụm ngôn ngữ về lại menu desktop
+            if (desktopPlace && mobilePlace.children.length > 0) {
+                desktopPlace.appendChild(mobilePlace.firstElementChild);
+            }
+        }
+    }
+
+    // Chạy khi vừa load trang và khi xoay/đổi kích thước màn hình
+    window.addEventListener('resize', moveLanguageFolder);
+    window.addEventListener('load', moveLanguageFolder);
+</script>
+
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<style>
+    /* KHUNG CHỨA CẢ CỤM */
+    .language-wrapper {
+        display: inline-flex !important;
+        align-items: center !important;
+        gap: 5px !important;
+        position: relative !important;
+        white-space: nowrap !important;
+    }
+
+    /* Ô CHỨA WIDGET GOOGLE */
+    #google_translate_element, #google_mobile_place {
+        position: relative !important;
+        width: 46px !important;
+        height: 26px !important;
+        display: flex !important;
+        align-items: center;
+        justify-content: center;
+    }
+
+    /* ÉP HIỆN Ô CAM (PHÁ TÀNG HÌNH TRÊN MOBILE) */
+    select.goog-te-combo {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        position: absolute !important;
+        top: 0; left: 0;
+        width: 100% !important;
+        height: 100% !important;
+        border: 2px solid #e67e22 !important;
+        border-radius: 15px !important;
+        background-color: white !important;
+        -webkit-appearance: none !important; /* Quan trọng cho iPhone */
+        appearance: none !important;
+        color: transparent !important;
+        z-index: 5 !important; /* Lớp nền */
+        cursor: pointer !important;
+    }
+
+    /* ÉP HIỆN MŨI TÊN ĐÈ LÊN TRÊN Ô */
+    #google_translate_element::after, #google_mobile_place::after {
+        content: "" !important;
+        width: 0; height: 0;
+        border-left: 5px solid transparent !important;
+        border-right: 5px solid transparent !important;
+        border-top: 6px solid #e67e22 !important;
+        position: absolute !important;
+        top: 50% !important;
+        left: 50% !important;
+        transform: translate(-50%, -30%) !important;
+        z-index: 10 !important; /* Nằm trên ô cam */
+        pointer-events: none !important;
+    }
+
+    /* DỌN RÁC GOOGLE */
+    .goog-logo-link, .goog-te-gadget span, .goog-te-banner-frame { display: none !important; }
+    body { top: 0px !important; }
+</style>
+</body>
+</html>
+
